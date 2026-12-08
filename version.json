@@ -1,28 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-08T22:00:00Z",
+  "updated_utc": "2026-12-08T22:19:24Z",
   "release_tag": "v5.8.0",
   "apps": {
     "windows_pureprotect": {
       "version": "5.8.0",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Setup-v5.8.0-Win64.exe",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Portable-v5.8.0-Win64.zip",
-      "sha256": "<auto-computed>",
-      "changelog": "Commercial-safe threat feeds (Phishing.Database, Spamhaus DROP, CISA KEV) and PureSuite Pro locks."
+      "sha256": "4fb64c7e0d4b8f47399d1ff52e974f71aed97243658894eca7ffc34e0e3523cb",
+      "size_bytes": 29480379,
+      "changelog": "Commercial-safe feeds (Phishing.Database, Spamhaus DROP, CISA KEV), Pro locks, and UI stability fixes.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Portable-v5.8.0-Win64.zip"
     },
     "android_pureprotect": {
       "version": "5.8.0",
-      "version_code": 11,
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-v5.8.0.apk",
-      "sha256": "<auto-computed>",
-      "changelog": "Active spyware hook audit (Accessibility, Device Admin, Notification Readers) and Downloads/APK antivirus scan."
+      "sha256": "891ec6fafefbefe8c26f336dc6ffde6b08d43d5c64ca7f7aa5ed3098f765a053",
+      "size_bytes": 7197070,
+      "changelog": "AssoEchap Stalkerware IOCs, active spyware hook audit, Downloads/APK antivirus scanner, and Phishing.Database DNS.",
+      "version_code": 11
     },
     "android_purecall": {
       "version": "2.5.0",
-      "version_code": 8,
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureCall-v2.5.0.apk",
-      "sha256": "<auto-computed>",
-      "changelog": "Phishing.Database smishing URL guard and shared PureSuite Pro license unlock."
+      "sha256": "b043dcac74b02c481b33d3129b33a804cac4e5d949d6ecfa74f5a67ba9099d72",
+      "size_bytes": 19890694,
+      "changelog": "Phishing.Database smishing URL guard and shared PureSuite Pro license unlock.",
+      "version_code": 8
     }
   }
 }
