@@ -1,5 +1,28 @@
 {
-  "version": "2.3.0",
-  "notes": "Process-aware AI anomaly filter, Auto-Fix inspector, and OTA updater.",
-  "installer_url": "https://github.com/thatkrazy006guy/pureprotect-releases/releases/download/v2.3.0/PureProtect_Setup.exe"
+  "schema": 2,
+  "updated_utc": "2026-12-08T22:00:00Z",
+  "release_tag": "v5.8.0",
+  "apps": {
+    "windows_pureprotect": {
+      "version": "5.8.0",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Setup-v5.8.0-Win64.exe",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Portable-v5.8.0-Win64.zip",
+      "sha256": "<auto-computed>",
+      "changelog": "Commercial-safe threat feeds (Phishing.Database, Spamhaus DROP, CISA KEV) and PureSuite Pro locks."
+    },
+    "android_pureprotect": {
+      "version": "5.8.0",
+      "version_code": 11,
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-v5.8.0.apk",
+      "sha256": "<auto-computed>",
+      "changelog": "Active spyware hook audit (Accessibility, Device Admin, Notification Readers) and Downloads/APK antivirus scan."
+    },
+    "android_purecall": {
+      "version": "2.5.0",
+      "version_code": 8,
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureCall-v2.5.0.apk",
+      "sha256": "<auto-computed>",
+      "changelog": "Phishing.Database smishing URL guard and shared PureSuite Pro license unlock."
+    }
+  }
 }
