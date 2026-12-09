@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-09T21:34:57Z",
+  "updated_utc": "2026-12-09T21:42:29Z",
   "release_tag": "v5.8.1",
   "apps": {
     "windows_pureprotect": {
@@ -14,7 +14,7 @@
     "android_pureprotect": {
       "version": "5.8.1",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.1/PureProtect-v5.8.1.apk",
-      "sha256": "62f6d622525076dc3e4c407abb800aa58d434bc9c40ea81116f6733990b31540",
+      "sha256": "a3b312ca4470d088da17be43429c5966bb95bc61650da38e5051fb4a27fa8132",
       "size_bytes": 7214034,
       "changelog": "AssoEchap Stalkerware IOCs, active spyware hook audit, Downloads/APK antivirus scanner, and Phishing.Database DNS.",
       "version_code": 12
@@ -22,8 +22,8 @@
     "android_purecall": {
       "version": "2.5.1",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.1/PureCall-v2.5.1.apk",
-      "sha256": "43a9aa1c217a35228318f3d97101574bd84d17696124faae9c876e39f2450e27",
-      "size_bytes": 19923802,
+      "sha256": "120124a30fadbc169c1ea3d9eef35ff5478f5b300e36b7266ccc24c136aad28a",
+      "size_bytes": 19923770,
       "changelog": "Phishing.Database smishing URL guard and shared PureSuite Pro license unlock.",
       "version_code": 9
     }
