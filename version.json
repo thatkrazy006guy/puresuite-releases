@@ -1,28 +1,28 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-08T22:32:22Z",
-  "release_tag": "v5.8.0",
+  "updated_utc": "2026-12-09T21:09:30Z",
+  "release_tag": "v5.8.1",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.8.0",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Setup-v5.8.0-Win64.exe",
-      "sha256": "c25e0e77ae1ff6b8e6b57b85de89e8312615d0f79554fcbb6b25daf0bceaa25a",
-      "size_bytes": 29493968,
+      "version": "5.8.1",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.1/PureProtect-Setup-v5.8.1-Win64.exe",
+      "sha256": "027baabb100a4f9f6db3c4d88408506fca12175fd2baced288903de5da649300",
+      "size_bytes": 29487360,
       "changelog": "Commercial-safe feeds (Phishing.Database, Spamhaus DROP, CISA KEV), Pro locks, and UI stability fixes.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-Portable-v5.8.0-Win64.zip"
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.1/PureProtect-Portable-v5.8.1-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.8.0",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureProtect-v5.8.0.apk",
-      "sha256": "d4f5e52737691f7aa019e1bb4c4843a0d13778f832336e8eb180cdde69f421fd",
+      "version": "5.8.1",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.1/PureProtect-v5.8.1.apk",
+      "sha256": "89d9110346063c378e077f24ea57accf56980f48104b990b17bce84c54683d64",
       "size_bytes": 7214034,
       "changelog": "AssoEchap Stalkerware IOCs, active spyware hook audit, Downloads/APK antivirus scanner, and Phishing.Database DNS.",
       "version_code": 11
     },
     "android_purecall": {
-      "version": "2.5.0",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.0/PureCall-v2.5.0.apk",
-      "sha256": "03ac90f0470d4bc23908e02d4049c5e8cba3e92e977596bced1fcd85c90c76f0",
+      "version": "2.5.1",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.1/PureCall-v2.5.1.apk",
+      "sha256": "ccb3bff36fd56477860cefaac6b6d1840ad23e1632f9339ff80b3c99fef3f63d",
       "size_bytes": 19923802,
       "changelog": "Phishing.Database smishing URL guard and shared PureSuite Pro license unlock.",
       "version_code": 8
