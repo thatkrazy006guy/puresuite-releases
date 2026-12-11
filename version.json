@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-11T03:31:47Z",
-  "release_tag": "v5.8.2",
+  "updated_utc": "2026-12-11T16:29:28Z",
+  "release_tag": "v5.8.3",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.8.2",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.2/PureProtect-Setup-v5.8.2-Win64.exe",
-      "sha256": "3340762d8b639146d341d5370af95680809de17c059b90fd7f0fd6e09939fa1e",
-      "size_bytes": 29492789,
-      "changelog": "Fixed legacy startup script cleanup on Windows boot and added automatic startup self-heal.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.2/PureProtect-Portable-v5.8.2-Win64.zip"
+      "version": "5.8.3",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureProtect-Setup-v5.8.3-Win64.exe",
+      "sha256": "3eec42127d5f009fae4b246618df21128b85c11fb272cf1649d497e0f0cb56f6",
+      "size_bytes": 29488362,
+      "changelog": "Added silent OTA auto-relaunch, post-update confirmation banner, and synced UI version labels.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureProtect-Portable-v5.8.3-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.8.2",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.2/PureProtect-v5.8.2.apk",
-      "sha256": "ac828122b8d56fc79895a78ca1e847b7c85fcb50dcb3e5f734dad23bccf6b961",
+      "version": "5.8.3",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureProtect-v5.8.3.apk",
+      "sha256": "9653088e09a41883052f852535f8d4445c856a8d66f1f3ab5bb56bdd0c6cbef6",
       "size_bytes": 7214034,
-      "changelog": "Security feed and stability maintenance release",
-      "version_code": 13
+      "changelog": "Maintenance release synced with PureSuite v5.8.3.",
+      "version_code": 14
     },
     "android_purecall": {
-      "version": "2.5.2",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.2/PureCall-v2.5.2.apk",
-      "sha256": "e3140cd839eb717bc0a4ed231dcdd404dd3bde23e81a4972d5f21cdec0c82540",
-      "size_bytes": 19940158,
-      "changelog": "Fixed Total Active Protection counter to display cumulative offline SQLite threat totals across syncs.",
-      "version_code": 10
+      "version": "2.5.3",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureCall-v2.5.3.apk",
+      "sha256": "5cc2d13b1ad21190be632a4048aad59ec41b501f768c8d658d98bbba18a93300",
+      "size_bytes": 19940154,
+      "changelog": "Maintenance release synced with PureSuite v5.8.3.",
+      "version_code": 11
     }
   }
 }
