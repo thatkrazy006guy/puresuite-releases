@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-11T16:29:28Z",
-  "release_tag": "v5.8.3",
+  "updated_utc": "2026-12-12T05:49:23Z",
+  "release_tag": "v5.8.4",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.8.3",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureProtect-Setup-v5.8.3-Win64.exe",
-      "sha256": "3eec42127d5f009fae4b246618df21128b85c11fb272cf1649d497e0f0cb56f6",
-      "size_bytes": 29488362,
-      "changelog": "Added silent OTA auto-relaunch, post-update confirmation banner, and synced UI version labels.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureProtect-Portable-v5.8.3-Win64.zip"
+      "version": "5.8.4",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureProtect-Setup-v5.8.4-Win64.exe",
+      "sha256": "45b0e415c4d175cd1749ba454cb1f7ce537dfdc2ee56fdbe52f0f1bb40b51e18",
+      "size_bytes": 29493116,
+      "changelog": "Added startup OTA update popup and fixed active background updater re-flagging.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureProtect-Portable-v5.8.4-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.8.3",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureProtect-v5.8.3.apk",
-      "sha256": "9653088e09a41883052f852535f8d4445c856a8d66f1f3ab5bb56bdd0c6cbef6",
-      "size_bytes": 7214034,
-      "changelog": "Maintenance release synced with PureSuite v5.8.3.",
-      "version_code": 14
+      "version": "5.8.4",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureProtect-v5.8.4.apk",
+      "sha256": "f38817e305fe607985ab14ec4164165f406bbe2285153d1aa88e97c3fe58c1a4",
+      "size_bytes": 7230414,
+      "changelog": "Fixed background VPN battery/CPU drain (Os.poll) and added startup OTA update popup.",
+      "version_code": 15
     },
     "android_purecall": {
-      "version": "2.5.3",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.3/PureCall-v2.5.3.apk",
-      "sha256": "5cc2d13b1ad21190be632a4048aad59ec41b501f768c8d658d98bbba18a93300",
+      "version": "2.5.4",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureCall-v2.5.4.apk",
+      "sha256": "50be565196fe712deac2ec9e177b2eb46fd056df34be2ccadce40cbda389a2ea",
       "size_bytes": 19940154,
-      "changelog": "Maintenance release synced with PureSuite v5.8.3.",
-      "version_code": 11
+      "changelog": "Restricted text guard strictly to SMS/RCS apps and whitelisted group-chat contacts.",
+      "version_code": 12
     }
   }
 }
