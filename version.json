@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-12T05:49:23Z",
-  "release_tag": "v5.8.4",
+  "updated_utc": "2026-12-12T19:58:10Z",
+  "release_tag": "v5.8.5",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.8.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureProtect-Setup-v5.8.4-Win64.exe",
-      "sha256": "45b0e415c4d175cd1749ba454cb1f7ce537dfdc2ee56fdbe52f0f1bb40b51e18",
-      "size_bytes": 29493116,
-      "changelog": "Added startup OTA update popup and fixed active background updater re-flagging.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureProtect-Portable-v5.8.4-Win64.zip"
+      "version": "5.8.5",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureProtect-Setup-v5.8.5-Win64.exe",
+      "sha256": "8458bce30cfce288c2f064b726d0a84a8fd967d5a3b99aecd9d4b8823978036d",
+      "size_bytes": 29512187,
+      "changelog": "Added Copy-Paste Scam Guard, smart 3-stage virus verification, Defender-safe self-test, and plain-English UI refresh.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureProtect-Portable-v5.8.5-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.8.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureProtect-v5.8.4.apk",
-      "sha256": "f38817e305fe607985ab14ec4164165f406bbe2285153d1aa88e97c3fe58c1a4",
+      "version": "5.8.5",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureProtect-v5.8.5.apk",
+      "sha256": "97b901f8b013bcf2f3cb88d7c3de8bf6d82c18a5889287672eba943f05b77d4d",
       "size_bytes": 7230414,
-      "changelog": "Fixed background VPN battery/CPU drain (Os.poll) and added startup OTA update popup.",
-      "version_code": 15
+      "changelog": "Plain-English Home, Web & Tracker Shield, and PureVault UI refresh.",
+      "version_code": 16
     },
     "android_purecall": {
-      "version": "2.5.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.4/PureCall-v2.5.4.apk",
-      "sha256": "50be565196fe712deac2ec9e177b2eb46fd056df34be2ccadce40cbda389a2ea",
+      "version": "2.5.5",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureCall-v2.5.5.apk",
+      "sha256": "f9d553c37b4cf388a5d499e7b9a84561b07eb9a76fc072775499efa40ee5f03f",
       "size_bytes": 19940154,
-      "changelog": "Restricted text guard strictly to SMS/RCS apps and whitelisted group-chat contacts.",
-      "version_code": 12
+      "changelog": "Plain-English Home, Community Shield, and Scam Text Shield UI refresh.",
+      "version_code": 13
     }
   }
 }
