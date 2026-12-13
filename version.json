@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-13T04:39:38Z",
-  "release_tag": "v5.9.0",
+  "updated_utc": "2026-12-13T23:58:38Z",
+  "release_tag": "v5.9.1",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.9.0",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureProtect-Setup-v5.9.0-Win64.exe",
-      "sha256": "8535fed9ccfca6022fe13e9caf9331a3c00d785b8a55e4b00ad8b2afb7e8cec1",
-      "size_bytes": 29546972,
-      "changelog": "Added Pro Downloads Auto-Guard, Right-Click AI Explain This File, 1-Click 6-Rule Privacy Lock, 1-Click Boot Speedup, and Household Health & Family Scam Alerts.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureProtect-Portable-v5.9.0-Win64.zip"
+      "version": "5.9.1",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-Setup-v5.9.1-Win64.exe",
+      "sha256": "beb89ba53879af21d737fd351b8ecd16d791f3b5ee003be1cfa5412eb9e68c9b",
+      "size_bytes": 29460641,
+      "changelog": "Reorganized Active Shields into 4 clean sub-tabs with a dedicated Household Sync tab, fixed nested card layout, and added an expandable area-by-area How-To guide.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-Portable-v5.9.1-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.9.0",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureProtect-v5.9.0.apk",
-      "sha256": "6e729bc3817cefeade86666ca660f2d9f1c8f5503b97e05c8f338e6bb82dc344",
+      "version": "5.9.1",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-v5.9.1.apk",
+      "sha256": "506c43c29ab64e854fe5102e7b16b1278e8fee582aa66db131da14a58a216cd4",
       "size_bytes": 7246958,
-      "changelog": "Added free Share-Sheet QR & Link Deep-Scan with AI verdicts, Pro Household Health Sync, dynamic version headers, and updated Pro ($8/mo) & Founders Pass UI.",
-      "version_code": 17
+      "changelog": "Split Vault into Link & QR, Passwords, and Household sub-tabs, added an expandable area-by-area How-To guide, improved button wrapping, and enabled instant same-day OTA alerts.",
+      "version_code": 18
     },
     "android_purecall": {
-      "version": "2.6.0",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureCall-v2.6.0.apk",
-      "sha256": "511ab0a7c4de16d86927e6f59a7dbfe449971860aac67b59d91733d7e5595b50",
-      "size_bytes": 20054846,
-      "changelog": "Added Visual Voicemail Triage, Smart AI Reply Tones (Polite, Short & Firm, Business), Pro Family Scam Alerts, and 1-tap Missed-Call Gatekeeper.",
-      "version_code": 14
+      "version": "2.6.1",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureCall-v2.6.1.apk",
+      "sha256": "7be6c1e429d4ea560112063beb16c9f58f9363b3bd74302e1560ae0b4272d20c",
+      "size_bytes": 20071230,
+      "changelog": "Split Rules into Call Rules and SMS Filters, moved Family Alerts to the Cloud tab, fixed cut-off Remove buttons, added an expandable How-To guide, and fixed dynamic version & OTA prompts.",
+      "version_code": 15
     }
   }
 }
