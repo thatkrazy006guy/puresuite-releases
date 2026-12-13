@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-12T19:58:10Z",
-  "release_tag": "v5.8.5",
+  "updated_utc": "2026-12-13T04:39:38Z",
+  "release_tag": "v5.9.0",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.8.5",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureProtect-Setup-v5.8.5-Win64.exe",
-      "sha256": "8458bce30cfce288c2f064b726d0a84a8fd967d5a3b99aecd9d4b8823978036d",
-      "size_bytes": 29512187,
-      "changelog": "Added Copy-Paste Scam Guard, smart 3-stage virus verification, Defender-safe self-test, and plain-English UI refresh.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureProtect-Portable-v5.8.5-Win64.zip"
+      "version": "5.9.0",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureProtect-Setup-v5.9.0-Win64.exe",
+      "sha256": "8535fed9ccfca6022fe13e9caf9331a3c00d785b8a55e4b00ad8b2afb7e8cec1",
+      "size_bytes": 29546972,
+      "changelog": "Added Pro Downloads Auto-Guard, Right-Click AI Explain This File, 1-Click 6-Rule Privacy Lock, 1-Click Boot Speedup, and Household Health & Family Scam Alerts.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureProtect-Portable-v5.9.0-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.8.5",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureProtect-v5.8.5.apk",
-      "sha256": "97b901f8b013bcf2f3cb88d7c3de8bf6d82c18a5889287672eba943f05b77d4d",
-      "size_bytes": 7230414,
-      "changelog": "Plain-English Home, Web & Tracker Shield, and PureVault UI refresh.",
-      "version_code": 16
+      "version": "5.9.0",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureProtect-v5.9.0.apk",
+      "sha256": "6e729bc3817cefeade86666ca660f2d9f1c8f5503b97e05c8f338e6bb82dc344",
+      "size_bytes": 7246958,
+      "changelog": "Added free Share-Sheet QR & Link Deep-Scan with AI verdicts, Pro Household Health Sync, dynamic version headers, and updated Pro ($8/mo) & Founders Pass UI.",
+      "version_code": 17
     },
     "android_purecall": {
-      "version": "2.5.5",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.8.5/PureCall-v2.5.5.apk",
-      "sha256": "f9d553c37b4cf388a5d499e7b9a84561b07eb9a76fc072775499efa40ee5f03f",
-      "size_bytes": 19940154,
-      "changelog": "Plain-English Home, Community Shield, and Scam Text Shield UI refresh.",
-      "version_code": 13
+      "version": "2.6.0",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.0/PureCall-v2.6.0.apk",
+      "sha256": "511ab0a7c4de16d86927e6f59a7dbfe449971860aac67b59d91733d7e5595b50",
+      "size_bytes": 20054846,
+      "changelog": "Added Visual Voicemail Triage, Smart AI Reply Tones (Polite, Short & Firm, Business), Pro Family Scam Alerts, and 1-tap Missed-Call Gatekeeper.",
+      "version_code": 14
     }
   }
 }
