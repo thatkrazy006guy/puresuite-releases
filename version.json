@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-13T23:58:38Z",
+  "updated_utc": "2026-12-14T00:33:31Z",
   "release_tag": "v5.9.1",
   "apps": {
     "windows_pureprotect": {
       "version": "5.9.1",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-Setup-v5.9.1-Win64.exe",
-      "sha256": "beb89ba53879af21d737fd351b8ecd16d791f3b5ee003be1cfa5412eb9e68c9b",
-      "size_bytes": 29460641,
+      "sha256": "a69a2221c21f64637c515d2f324f02d88a8c412eed03bff1ce9301dd8fe67ff3",
+      "size_bytes": 29460695,
       "changelog": "Reorganized Active Shields into 4 clean sub-tabs with a dedicated Household Sync tab, fixed nested card layout, and added an expandable area-by-area How-To guide.",
       "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-Portable-v5.9.1-Win64.zip"
     },
