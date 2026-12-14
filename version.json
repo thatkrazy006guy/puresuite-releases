@@ -1,27 +1,27 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-14T05:33:45Z",
-  "release_tag": "v5.9.1",
+  "updated_utc": "2026-12-14T05:39:19Z",
+  "release_tag": "v5.9.2",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.9.1",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-Setup-v5.9.1-Win64.exe",
-      "sha256": "a69a2221c21f64637c515d2f324f02d88a8c412eed03bff1ce9301dd8fe67ff3",
-      "size_bytes": 29460695,
+      "version": "5.9.2",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureProtect-Setup-v5.9.2-Win64.exe",
+      "sha256": "c890b43ec7076b453f3dd799136389f1b15f1a7d0b87dd3137e2142104abec18",
+      "size_bytes": 29549431,
       "changelog": "Reorganized Active Shields into 4 clean sub-tabs with a dedicated Household Sync tab, fixed nested card layout, and added an expandable area-by-area How-To guide.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-Portable-v5.9.1-Win64.zip"
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureProtect-Portable-v5.9.2-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.9.1",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureProtect-v5.9.1.apk",
-      "sha256": "506c43c29ab64e854fe5102e7b16b1278e8fee582aa66db131da14a58a216cd4",
+      "version": "5.9.2",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureProtect-v5.9.2.apk",
+      "sha256": "a04a0c15932838285406ec1a4fa315b1f3defa15395c36eb88bf91e2193246c5",
       "size_bytes": 7246958,
       "changelog": "Split Vault into Link & QR, Passwords, and Household sub-tabs, added an expandable area-by-area How-To guide, improved button wrapping, and enabled instant same-day OTA alerts.",
-      "version_code": 18
+      "version_code": 19
     },
     "android_purecall": {
       "version": "2.6.1",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.1/PureCall-v2.6.1.apk",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureCall-v2.6.1.apk",
       "sha256": "7be6c1e429d4ea560112063beb16c9f58f9363b3bd74302e1560ae0b4272d20c",
       "size_bytes": 20071230,
       "changelog": "Split Rules into Call Rules and SMS Filters, moved Family Alerts to the Cloud tab, fixed cut-off Remove buttons, added an expandable How-To guide, and fixed dynamic version & OTA prompts.",
