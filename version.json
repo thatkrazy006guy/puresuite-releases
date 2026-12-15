@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-14T05:39:19Z",
-  "release_tag": "v5.9.2",
+  "updated_utc": "2026-12-15T00:19:22Z",
+  "release_tag": "v5.9.3",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.9.2",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureProtect-Setup-v5.9.2-Win64.exe",
-      "sha256": "c890b43ec7076b453f3dd799136389f1b15f1a7d0b87dd3137e2142104abec18",
-      "size_bytes": 29549431,
-      "changelog": "Reorganized Active Shields into 4 clean sub-tabs with a dedicated Household Sync tab, fixed nested card layout, and added an expandable area-by-area How-To guide.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureProtect-Portable-v5.9.2-Win64.zip"
+      "version": "5.9.3",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Setup-v5.9.3-Win64.exe",
+      "sha256": "c42269168e69a1564ec557fb4133ee12c7f389d4a8e48d43ad3184813516a742",
+      "size_bytes": 29550476,
+      "changelog": "Added Blocklist sync status & diff, 1-tap DNS Allowlist, and faster Balanced Windows hosts immunization.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Portable-v5.9.3-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.9.2",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureProtect-v5.9.2.apk",
-      "sha256": "a04a0c15932838285406ec1a4fa315b1f3defa15395c36eb88bf91e2193246c5",
+      "version": "5.9.3",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-v5.9.3.apk",
+      "sha256": "58df93bd6d84d1eb5de3d3b5726fa7fda87e9c6ed9eec791f3a7830cdffd7ca6",
       "size_bytes": 7246958,
-      "changelog": "Split Vault into Link & QR, Passwords, and Household sub-tabs, added an expandable area-by-area How-To guide, improved button wrapping, and enabled instant same-day OTA alerts.",
-      "version_code": 19
+      "changelog": "Added Blocklist sync status & diff, 1-tap DNS Allowlist, and faster Balanced Windows hosts immunization.",
+      "version_code": 20
     },
     "android_purecall": {
-      "version": "2.6.1",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.2/PureCall-v2.6.1.apk",
-      "sha256": "7be6c1e429d4ea560112063beb16c9f58f9363b3bd74302e1560ae0b4272d20c",
-      "size_bytes": 20071230,
-      "changelog": "Split Rules into Call Rules and SMS Filters, moved Family Alerts to the Cloud tab, fixed cut-off Remove buttons, added an expandable How-To guide, and fixed dynamic version & OTA prompts.",
-      "version_code": 15
+      "version": "2.6.2",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureCall-v2.6.2.apk",
+      "sha256": "35a4d1e2ba3b97bfa7e9a3a368b06a5816792f86d8516865d30375886d17f082",
+      "size_bytes": 20071226,
+      "changelog": "Added Silent SMS Junk Vault with 7726 reporting, defanged links, and Zero-Leak Gatekeeper with Google Voice support.",
+      "version_code": 16
     }
   }
 }
