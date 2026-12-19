@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-19T05:53:54Z",
+  "updated_utc": "2026-12-19T06:06:20Z",
   "release_tag": "v5.9.3",
   "apps": {
     "windows_pureprotect": {
       "version": "5.9.3",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Setup-v5.9.3-Win64.exe",
-      "sha256": "baf88caa80722b936ab8e99aa7b2c2531ee5ae593bc75ce91ed237bbed10615c",
-      "size_bytes": 29458820,
+      "sha256": "5058dc46570273a362d2695192c71ad1ed793430a9b1a199d5ca91fdd6037234",
+      "size_bytes": 29456303,
       "changelog": "Added Blocklist sync status & diff, 1-tap DNS Allowlist, and faster Balanced Windows hosts immunization.",
       "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Portable-v5.9.3-Win64.zip"
     },
@@ -20,12 +20,12 @@
       "version_code": 20
     },
     "android_purecall": {
-      "version": "2.6.3",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureCall-v2.6.3.apk",
-      "sha256": "3295a9710b78e3d3db519a5970932260c6bb397b49c174e8053844d52ad820c1",
-      "size_bytes": 20103994,
-      "changelog": "New 3-tab SMS triage (Review, Blocked, Safe), faster scam alert silencing, 7726 ignore, and shared community AI learning.",
-      "version_code": 17
+      "version": "2.6.4",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureCall-v2.6.4.apk",
+      "sha256": "55a4d5bf506b40598ba02da04120c36adfe02568903577c896ec7af33c60e5ef",
+      "size_bytes": 20136762,
+      "changelog": "Organized Review, removed Test Voicemails",
+      "version_code": 18
     }
   }
 }
