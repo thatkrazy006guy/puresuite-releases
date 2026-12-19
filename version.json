@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-15T00:19:22Z",
+  "updated_utc": "2026-12-19T05:53:54Z",
   "release_tag": "v5.9.3",
   "apps": {
     "windows_pureprotect": {
       "version": "5.9.3",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Setup-v5.9.3-Win64.exe",
-      "sha256": "c42269168e69a1564ec557fb4133ee12c7f389d4a8e48d43ad3184813516a742",
-      "size_bytes": 29550476,
+      "sha256": "baf88caa80722b936ab8e99aa7b2c2531ee5ae593bc75ce91ed237bbed10615c",
+      "size_bytes": 29458820,
       "changelog": "Added Blocklist sync status & diff, 1-tap DNS Allowlist, and faster Balanced Windows hosts immunization.",
       "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Portable-v5.9.3-Win64.zip"
     },
@@ -20,12 +20,12 @@
       "version_code": 20
     },
     "android_purecall": {
-      "version": "2.6.2",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureCall-v2.6.2.apk",
-      "sha256": "35a4d1e2ba3b97bfa7e9a3a368b06a5816792f86d8516865d30375886d17f082",
-      "size_bytes": 20071226,
-      "changelog": "Added Silent SMS Junk Vault with 7726 reporting, defanged links, and Zero-Leak Gatekeeper with Google Voice support.",
-      "version_code": 16
+      "version": "2.6.3",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureCall-v2.6.3.apk",
+      "sha256": "3295a9710b78e3d3db519a5970932260c6bb397b49c174e8053844d52ad820c1",
+      "size_bytes": 20103994,
+      "changelog": "New 3-tab SMS triage (Review, Blocked, Safe), faster scam alert silencing, 7726 ignore, and shared community AI learning.",
+      "version_code": 17
     }
   }
 }
