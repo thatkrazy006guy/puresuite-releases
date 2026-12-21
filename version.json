@@ -1,27 +1,27 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-19T06:06:20Z",
-  "release_tag": "v5.9.3",
+  "updated_utc": "2026-12-21T20:05:26Z",
+  "release_tag": "v5.9.4",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.9.3",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Setup-v5.9.3-Win64.exe",
-      "sha256": "5058dc46570273a362d2695192c71ad1ed793430a9b1a199d5ca91fdd6037234",
-      "size_bytes": 29456303,
-      "changelog": "Added Blocklist sync status & diff, 1-tap DNS Allowlist, and faster Balanced Windows hosts immunization.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-Portable-v5.9.3-Win64.zip"
+      "version": "5.9.4",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-Setup-v5.9.4-Win64.exe",
+      "sha256": "d33aadb892131f54a33940287f1a7c82f212167bac7d7a2aaffe5e584bb7d90a",
+      "size_bytes": 29546247,
+      "changelog": "Added Diagnostic setting, removed testing.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-Portable-v5.9.4-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.9.3",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureProtect-v5.9.3.apk",
-      "sha256": "58df93bd6d84d1eb5de3d3b5726fa7fda87e9c6ed9eec791f3a7830cdffd7ca6",
-      "size_bytes": 7246958,
-      "changelog": "Added Blocklist sync status & diff, 1-tap DNS Allowlist, and faster Balanced Windows hosts immunization.",
-      "version_code": 20
+      "version": "5.9.4",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-v5.9.4.apk",
+      "sha256": "491a30abc1fcf03fe2676e5ca643c5d836ddcdb8c25b9c058c93ddafc5ac4f35",
+      "size_bytes": 7246954,
+      "changelog": "Added Diagnostic setting, removed testing.",
+      "version_code": 21
     },
     "android_purecall": {
       "version": "2.6.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.3/PureCall-v2.6.4.apk",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureCall-v2.6.4.apk",
       "sha256": "55a4d5bf506b40598ba02da04120c36adfe02568903577c896ec7af33c60e5ef",
       "size_bytes": 20136762,
       "changelog": "Organized Review, removed Test Voicemails",
