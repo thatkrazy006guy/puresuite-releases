@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-21T20:05:26Z",
+  "updated_utc": "2026-12-22T17:04:02Z",
   "release_tag": "v5.9.4",
   "apps": {
     "windows_pureprotect": {
       "version": "5.9.4",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-Setup-v5.9.4-Win64.exe",
-      "sha256": "d33aadb892131f54a33940287f1a7c82f212167bac7d7a2aaffe5e584bb7d90a",
-      "size_bytes": 29546247,
+      "sha256": "6267c3f163b506e3e51c29e8eba930cca36bc7aa413f417de48fec7ed425b34f",
+      "size_bytes": 29470419,
       "changelog": "Added Diagnostic setting, removed testing.",
       "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-Portable-v5.9.4-Win64.zip"
     },
