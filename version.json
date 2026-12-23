@@ -1,31 +1,31 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-22T17:45:27Z",
-  "release_tag": "v5.9.4",
+  "updated_utc": "2026-12-23T22:45:05Z",
+  "release_tag": "v5.9.5",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.9.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-Setup-v5.9.4-Win64.exe",
-      "sha256": "e09d68896714a2879cc1a1aa11fbf73094d38d68969ed3fe8bfe7dbc72a380fe",
-      "size_bytes": 29465563,
-      "changelog": "Added Diagnostic setting, removed testing.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-Portable-v5.9.4-Win64.zip"
+      "version": "5.9.5",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-Setup-v5.9.5-Win64.exe",
+      "sha256": "1a513bc2b83764880a5a5516cdee57e88814067402521a4781fedb851ebc7fb2",
+      "size_bytes": 29557990,
+      "changelog": "Bundle certifi + Windows CA store in the Windows OTA updater to fix SSL certificate errors on clean laptops; commercial-safe threat feeds (TweetFeed, OpenThreat, Phishing Army) and upgraded Wi-Fi & PureCall Cloud metrics.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-Portable-v5.9.5-Win64.zip"
     },
     "android_pureprotect": {
-      "version": "5.9.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureProtect-v5.9.4.apk",
-      "sha256": "491a30abc1fcf03fe2676e5ca643c5d836ddcdb8c25b9c058c93ddafc5ac4f35",
+      "version": "5.9.5",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-v5.9.5.apk",
+      "sha256": "b947ca62f553d74e14c5f573a5118d73a358b3a85e9021df8c81dcce5c3bbd8a",
       "size_bytes": 7246954,
-      "changelog": "Added Diagnostic setting, removed testing.",
-      "version_code": 21
+      "changelog": "Bundle certifi + Windows CA store in the Windows OTA updater to fix SSL certificate errors on clean laptops; commercial-safe threat feeds (TweetFeed, OpenThreat, Phishing Army) and upgraded Wi-Fi & PureCall Cloud metrics.",
+      "version_code": 22
     },
     "android_purecall": {
-      "version": "2.6.4",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.4/PureCall-v2.6.4.apk",
-      "sha256": "55a4d5bf506b40598ba02da04120c36adfe02568903577c896ec7af33c60e5ef",
-      "size_bytes": 20136762,
-      "changelog": "Organized Review, removed Test Voicemails",
-      "version_code": 18
+      "version": "2.6.5",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureCall-v2.6.5.apk",
+      "sha256": "24c78cb379800e20c64dcb599a449fd4941a59b993c3ca647277c1223c030cf5",
+      "size_bytes": 20153146,
+      "changelog": "Fix Caller ID cross-contamination on unrelated blocked calls; fix overlapping text & add saved Contacts lookup in Instant Scam Checker; add live Activity search bar (names & numbers); add device-only Manual Local Blocklist in Rules.",
+      "version_code": 19
     }
   }
 }
