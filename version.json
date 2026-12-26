@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-23T22:45:05Z",
+  "updated_utc": "2026-12-26T01:21:26Z",
   "release_tag": "v5.9.5",
   "apps": {
     "windows_pureprotect": {
       "version": "5.9.5",
       "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-Setup-v5.9.5-Win64.exe",
-      "sha256": "1a513bc2b83764880a5a5516cdee57e88814067402521a4781fedb851ebc7fb2",
-      "size_bytes": 29557990,
+      "sha256": "6320dba5e8c0d6d29922f2e250760cd2d997290d97e51a370c80f1d371dd8228",
+      "size_bytes": 29557111,
       "changelog": "Bundle certifi + Windows CA store in the Windows OTA updater to fix SSL certificate errors on clean laptops; commercial-safe threat feeds (TweetFeed, OpenThreat, Phishing Army) and upgraded Wi-Fi & PureCall Cloud metrics.",
       "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-Portable-v5.9.5-Win64.zip"
     },
@@ -25,7 +25,7 @@
       "sha256": "24c78cb379800e20c64dcb599a449fd4941a59b993c3ca647277c1223c030cf5",
       "size_bytes": 20153146,
       "changelog": "Fix Caller ID cross-contamination on unrelated blocked calls; fix overlapping text & add saved Contacts lookup in Instant Scam Checker; add live Activity search bar (names & numbers); add device-only Manual Local Blocklist in Rules.",
-      "version_code": 19
+      "version_code": 20
     }
   }
 }
