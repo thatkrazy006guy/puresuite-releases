@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-26T01:21:26Z",
+  "updated_utc": "2026-12-26T05:24:47Z",
   "release_tag": "v5.9.5",
   "apps": {
     "windows_pureprotect": {
@@ -20,11 +20,11 @@
       "version_code": 22
     },
     "android_purecall": {
-      "version": "2.6.5",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureCall-v2.6.5.apk",
-      "sha256": "24c78cb379800e20c64dcb599a449fd4941a59b993c3ca647277c1223c030cf5",
+      "version": "2.6.6",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureCall-v2.6.6.apk",
+      "sha256": "cedb1478fb91c1ee0cfb2e17a3dc27f74dfeab739a40b2a6181654a0ce2a840c",
       "size_bytes": 20153146,
-      "changelog": "Fix Caller ID cross-contamination on unrelated blocked calls; fix overlapping text & add saved Contacts lookup in Instant Scam Checker; add live Activity search bar (names & numbers); add device-only Manual Local Blocklist in Rules.",
+      "changelog": "Fix Samsung One UI Caller ID resolution for legitimate businesses (e.g. Affirm); fix OTA version matching; keep saved Contacts lookup, live Activity search, and Manual Local Blocklist.",
       "version_code": 20
     }
   }
