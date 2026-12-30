@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-26T05:24:47Z",
-  "release_tag": "v5.9.5",
+  "updated_utc": "2026-12-30T00:03:56Z",
+  "release_tag": "v6.0.0",
   "apps": {
     "windows_pureprotect": {
-      "version": "5.9.5",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-Setup-v5.9.5-Win64.exe",
-      "sha256": "6320dba5e8c0d6d29922f2e250760cd2d997290d97e51a370c80f1d371dd8228",
-      "size_bytes": 29557111,
-      "changelog": "Bundle certifi + Windows CA store in the Windows OTA updater to fix SSL certificate errors on clean laptops; commercial-safe threat feeds (TweetFeed, OpenThreat, Phishing Army) and upgraded Wi-Fi & PureCall Cloud metrics.",
-      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-Portable-v5.9.5-Win64.zip"
+      "version": "6.0.0",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.0/PureProtect-Setup-v6.0.0-Win64.exe",
+      "sha256": "c02841c049019e21c1107645eee5804fc13de1aff7b90c6304e82259015fce0c",
+      "size_bytes": 29599572,
+      "changelog": "PureProtect v6.0.0: Added Browser Extension Permission X-Ray (Core Free), Who's on My Wi-Fi? Home Network Watchdog (Pro), Infostealer Bodyguard & Guardian Scam Tripwire (Pro), redesigned 3x2 Quick Operations dashboard tiles, moved Scan Findings right under the Virus/Spyware scanners, and updated How-To & FAQs.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.0/PureProtect-Portable-v6.0.0-Win64.zip"
     },
     "android_pureprotect": {
       "version": "5.9.5",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureProtect-v5.9.5.apk",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.0/PureProtect-v5.9.5.apk",
       "sha256": "b947ca62f553d74e14c5f573a5118d73a358b3a85e9021df8c81dcce5c3bbd8a",
       "size_bytes": 7246954,
       "changelog": "Bundle certifi + Windows CA store in the Windows OTA updater to fix SSL certificate errors on clean laptops; commercial-safe threat feeds (TweetFeed, OpenThreat, Phishing Army) and upgraded Wi-Fi & PureCall Cloud metrics.",
@@ -21,7 +21,7 @@
     },
     "android_purecall": {
       "version": "2.6.6",
-      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v5.9.5/PureCall-v2.6.6.apk",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.0/PureCall-v2.6.6.apk",
       "sha256": "cedb1478fb91c1ee0cfb2e17a3dc27f74dfeab739a40b2a6181654a0ce2a840c",
       "size_bytes": 20153146,
       "changelog": "Fix Samsung One UI Caller ID resolution for legitimate businesses (e.g. Affirm); fix OTA version matching; keep saved Contacts lookup, live Activity search, and Manual Local Blocklist.",
