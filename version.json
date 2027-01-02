@@ -1,31 +1,31 @@
 {
-    "schema":  2,
-    "updated_utc":  "2026-12-30T03:15:24Z",
-    "release_tag":  "v6.0.1",
-    "apps":  {
-                 "windows_pureprotect":  {
-                                             "version":  "6.0.1",
-                                             "download_url":  "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.1/PureProtect-Setup-v6.0.1-Win64.exe",
-                                             "sha256":  "573519bd29e8b5c3d9cda89da7da79da53a6beb58d9d26fb0e264595dfa1c38e",
-                                             "size_bytes":  29610778,
-                                             "changelog":  "PureProtect v6.0.1: Dual Threat Health + Protection Score dashboard, automatic first-start posture check with dismissible 1-click recommendations, top-bar Activate Key button, Browser Extension Permission X-Ray (Core), Who\u0027s on My Wi-Fi? (Pro), Infostealer \u0026 Scam Guardian (Pro), and steady license badge sync.",
-                                             "portable_url":  "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.1/PureProtect-Portable-v6.0.1-Win64.zip"
-                                         },
-                 "android_pureprotect":  {
-                                             "version":  "6.0.1",
-                                             "download_url":  "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.1/PureProtect-v6.0.1.apk",
-                                             "sha256":  "b1ee32b7950a6f233a291ef6629102257ec8f6767d5515bb25b059a539c4c9e5",
-                                             "size_bytes":  7288069,
-                                             "changelog":  "PureProtect Android v6.0.1: Dual Threat Health + Protection Score hero cards, automatic posture check with dismissible 1-tap security recommendations, 1-tap Activate Key pill in the top bar, Remote-Access Scam Guard (AnyDesk/TeamViewer/RustDesk/ScreenConnect), and updated How-To Guide \u0026 FAQ.",
-                                             "version_code":  23
-                                         },
-                 "android_purecall":  {
-                                          "version":  "2.6.6",
-                                          "download_url":  "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.1/PureCall-v2.6.6.apk",
-                                          "sha256":  "cedb1478fb91c1ee0cfb2e17a3dc27f74dfeab739a40b2a6181654a0ce2a840c",
-                                          "size_bytes":  20153146,
-                                          "changelog":  "Fix Samsung One UI Caller ID resolution for legitimate businesses (e.g. Affirm); fix OTA version matching; keep saved Contacts lookup, live Activity search, and Manual Local Blocklist.",
-                                          "version_code":  20
-                                      }
-             }
+  "schema": 2,
+  "updated_utc": "2027-01-02T03:17:34Z",
+  "release_tag": "v6.0.2",
+  "apps": {
+    "windows_pureprotect": {
+      "version": "6.0.2",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.2/PureProtect-Setup-v6.0.2-Win64.exe",
+      "sha256": "fa702229168efea13070a9108a493ec2dbb16bd7d196f6c3990b5e0bd0b1566e",
+      "size_bytes": 29616846,
+      "changelog": "PureProtect v6.0.1: Dual Threat Health + Protection Score dashboard, automatic first-start posture check with dismissible 1-click recommendations, top-bar Activate Key button, Browser Extension Permission X-Ray (Core), Who's on My Wi-Fi? (Pro), Infostealer & Scam Guardian (Pro), and steady license badge sync.",
+      "portable_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.2/PureProtect-Portable-v6.0.2-Win64.zip"
+    },
+    "android_pureprotect": {
+      "version": "6.0.2",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.2/PureProtect-v6.0.2.apk",
+      "sha256": "8758382e79941e64b65f9f7e2320f092a893ef764110a7fe09bba19620613dda",
+      "size_bytes": 7279726,
+      "changelog": "Synced release with updated threat feeds, companion stability improvements, and cleaner help flows.automatic posture check with dismissible 1-tap security recommendations, 1-tap Activate Key pill in the top bar, Remote-Access Scam Guard (AnyDesk/TeamViewer/RustDesk/ScreenConnect), and updated How-To Guide & FAQ.",
+      "version_code": 24
+    },
+    "android_purecall": {
+      "version": "2.6.7",
+      "download_url": "https://github.com/thatkrazy006guy/puresuite-releases/releases/download/v6.0.2/PureCall-v2.6.7.apk",
+      "sha256": "eac5131002d1c4153bb6dc7b22d93da14b917fd8b49200059b78e72feb1dbc64",
+      "size_bytes": 20169534,
+      "changelog": "Added Quick Help guides on every tab and hard-reject spam routing for carrier When Busy voicemail forwarding.",
+      "version_code": 21
+    }
+  }
 }
